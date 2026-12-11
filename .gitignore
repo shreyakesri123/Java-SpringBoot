@@ -1,0 +1,24 @@
+
+# Maven
+target/
+**/target/
+
+# Java
+*.class
+
+# Eclipse
+.metadata/
+bin/
+**/bin/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+.env.*
+!.env.example
